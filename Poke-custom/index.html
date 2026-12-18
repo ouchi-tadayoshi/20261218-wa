@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>ポケモンシルエットクイズ</title>
+</head>
+
+<body>
+
+  <div id="app">
+
+    <h1>ポケモンシルエットクイズ</h1>
+
+    <!-- 問題番号 -->
+    <p id="question-number"></p>
+
+    <!-- シルエット画像 -->
+    <div id="pokemon"></div>
+
+    <!-- ヒント情報 -->
+    <div id="hint"></div>
+
+    <!-- 回答入力欄 -->
+    <input
+      type="text"
+      id="pokemon-name"
+      placeholder="ポケモンの名前を入力"
+    >
+
+    <button id="search-button">回答する</button>
+
+    <button id="next-button">次の問題</button>
+
+    <!-- 結果表示 -->
+    <div id="result"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
